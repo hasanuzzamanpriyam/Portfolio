@@ -9,8 +9,7 @@
     <script>
       (function() {
         var theme = localStorage.getItem('theme');
-        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-        var initialTheme = theme || (prefersDark ? 'dark' : 'light');
+        var initialTheme = theme || 'light';
         document.documentElement.dataset.theme = initialTheme;
       })();
     </script>

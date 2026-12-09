@@ -45,13 +45,6 @@
     themeToggle.addEventListener('click', toggleTheme);
   }
 
-  // Listen for system preference changes (only if no stored preference)
-  prefersDark.addEventListener?.('change', (e) => {
-    if (!getStoredTheme()) {
-      setTheme(e.matches ? 'dark' : 'light');
-    }
-  });
-
   // ============================================
   // SCROLL SPY (ACTIVE NAV)
   // ============================================
