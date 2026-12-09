@@ -6,6 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
         content="Hasanuzzaman Priyam is a software engineer building reliable backend systems, RESTful APIs, and useful web experiences.">
+    <script>
+      (function() {
+        var theme = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var initialTheme = theme || (prefersDark ? 'dark' : 'light');
+        document.documentElement.dataset.theme = initialTheme;
+      })();
+    </script>
     <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1D6P6SDJJD"></script>
 <script>
@@ -31,6 +39,11 @@
                     <span class="mark-glyph" aria-hidden="true">HP</span>
                     <span class="mark-label">Engineering dossier</span>
                 </a>
+
+                <button class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Toggle theme">
+                  <svg class="icon-sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                  <svg class="icon-moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
 
                 <div class="portrait-frame">
                     <img src="./assets/images/circular_avatar.png" alt="MD Hasanuzzaman Priyam" width="160"
@@ -68,23 +81,23 @@
 
         <main id="main-content" class="reading-column">
             <section id="top" class="hero reveal" aria-labelledby="hero-title">
-                <p class="hero-kicker"><span class="kicker-rule" aria-hidden="true"></span>Software engineering
+                <p class="hero-kicker entrance-1"><span class="kicker-rule" aria-hidden="true"></span>Software engineering
                     portfolio</p>
-                <h1 id="hero-title"><span class="hero-name">Hasanuzzaman</span> <span
-                        class="hero-name hero-name-accent">Priyam</span></h1>
-                <p class="hero-intro">I architect scalable backend systems and secure RESTful APIs, with a strong focus
+                <h1 id="hero-title"><span class="hero-name entrance-2">Hasanuzzaman</span> <span
+                        class="hero-name hero-name-accent entrance-3">Priyam</span></h1>
+                <p class="hero-intro entrance-4">I architect scalable backend systems and secure RESTful APIs, with a strong focus
                     on Laravel, database optimization, and building maintainable enterprise solutions.</p>
 
                 <div class="hero-actions">
-                    <a class="button button-primary" href="./assets/Hasanuzzaman_Priyam.pdf" target="_blank"
+                    <a class="button button-primary entrance-5" href="./assets/Hasanuzzaman_Priyam.pdf" target="_blank"
                         rel="noreferrer">Download résumé <span aria-hidden="true">↗</span></a>
-                    <a class="button button-secondary" href="https://github.com/hasanuzzamanpriyam" target="_blank"
+                    <a class="button button-secondary entrance-6" href="https://github.com/hasanuzzamanpriyam" target="_blank"
                         rel="noreferrer">View GitHub <span aria-hidden="true">↗</span></a>
-                    <a class="button button-tertiary" href="https://www.linkedin.com/in/hasanuzzaman-priyam-100216264/"
+                    <a class="button button-tertiary entrance-7" href="https://www.linkedin.com/in/hasanuzzaman-priyam-100216264/"
                         target="_blank" rel="noreferrer">View LinkedIn <span aria-hidden="true">↗</span></a>
                 </div>
 
-                <dl class="hero-meta">
+                <dl class="hero-meta entrance-8">
                     <div>
                         <dt>Focus</dt>
                         <dd>Backend &amp; API development</dd>
@@ -99,18 +112,18 @@
                     </div>
                 </dl>
 
-                <div class="signal-strip" aria-label="Selected impact signals">
-                    <div class="signal">
-                        <strong>99.9%</strong>
-                        <span>uptime on a transaction platform</span>
+                <div class="signal-strip entrance-9" aria-label="Selected impact signals">
+                    <div class="signal signal-entrance">
+                        <strong data-value="99.9">99.9%</strong>
+                        <span class="signal-rule">uptime on a transaction platform</span>
                     </div>
-                    <div class="signal">
-                        <strong>35%</strong>
-                        <span>faster API response time</span>
+                    <div class="signal signal-entrance">
+                        <strong data-value="35">35%</strong>
+                        <span class="signal-rule">faster API response time</span>
                     </div>
-                    <div class="signal">
-                        <strong>500+</strong>
-                        <span>daily medical records handled</span>
+                    <div class="signal signal-entrance">
+                        <strong data-value="500">500+</strong>
+                        <span class="signal-rule">daily medical records handled</span>
                     </div>
                 </div>
             </section>
