@@ -71,6 +71,7 @@
                     <a href="#job-search-agent" data-section="job-search-agent">AI Job-Search Agent</a>
                     <a href="#document-intelligence" data-section="document-intelligence">AI Document Intelligence</a>
                     <a href="#customer-support-agent" data-section="customer-support-agent">AI Customer Support Agent</a>
+                    <a href="#smartdesk" data-section="smartdesk">SmartDesk Service Desk</a>
                 </nav>
             </div>
 
@@ -821,6 +822,84 @@
 
                 <div class="hero-actions" style="margin-top: 2rem;">
                     <a class="button button-primary" href="https://github.com/hasanuzzamanpriyam/Customer-Suppor-Agent"
+                        target="_blank" rel="noreferrer">
+                        View on GitHub <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </section>
+
+            <section id="smartdesk" class="content-section reveal" aria-labelledby="smartdesk-title">
+                <header class="section-heading">
+                    <span class="section-index" aria-hidden="true">08</span>
+                    <div>
+                        <p class="eyebrow">Open source · AI agent</p>
+                        <h2 id="smartdesk-title">SmartDesk — AI-Powered Service Desk</h2>
+                    </div>
+                </header>
+                <p class="section-intro">An enterprise-grade full-stack service desk and automated ticket orchestration
+                    platform. SmartDesk eliminates manual triage bottlenecks and prevents SLA breaches through a hybrid
+                    AI/ML issue analyzer, a dynamic SLA calculation engine, and a deterministic sequential ticket
+                    workflow. Built with Laravel 12, React 18, Inertia.js, Tailwind CSS, and MySQL.</p>
+
+                <div class="capability-grid">
+                    <article class="capability-card">
+                        <span class="card-index" aria-hidden="true">01</span>
+                        <h3>Hybrid AI/ML issue triage</h3>
+                        <p>Evaluates unstructured issue text to produce an executive summary, recommend domain categories,
+                        predict urgency levels, and output a 3-step troubleshooting plan. Primary engine uses Google
+                        Gemini 1.5 Flash; a local rule-based heuristic fallback classifier ensures 100% operational
+                        continuity when cloud AI is unreachable.</p>
+                    </article>
+                    <article class="capability-card">
+                        <span class="card-index" aria-hidden="true">02</span>
+                        <h3>Dynamic SLA multiplier engine</h3>
+                        <p>Computes resolution deadlines by weighting each category's baseline turnaround hours against
+                        incident severity (Critical 0.5x, High 0.75x, Medium 1.0x, Low 1.5x). Flags SLA breaches in
+                        real time and powers dashboard KPI analytics.</p>
+                    </article>
+                    <article class="capability-card">
+                        <span class="card-index" aria-hidden="true">03</span>
+                        <h3>Strict sequential workflow</h3>
+                        <p>Enforces a finite state machine (open → in_progress → resolved → closed) with audit-immutable
+                        transitions, automated timestamping, and blocked illegal skips — guaranteeing audit integrity and
+                        reliable KPI metrics.</p>
+                    </article>
+                    <article class="capability-card">
+                        <span class="card-index" aria-hidden="true">04</span>
+                        <h3>RBAC + audited permissions</h3>
+                        <p>Role-based access control (Admin / User) with Laravel Policies: admins manage categories,
+                        reassign tickets, and advance any workflow; users scope to their own tickets. Every mutation is
+                        validated by dedicated FormRequest classes.</p>
+                    </article>
+                </div>
+
+                <div class="tech-groups" aria-label="Technical stack">
+                    <section class="tech-group">
+                        <p class="eyebrow">Built with</p>
+                        <h3>Stack</h3>
+                        <ul class="tech-list">
+                            <li>PHP 8.3 · Laravel 12.x</li>
+                            <li>React 18 · Inertia.js 2.0</li>
+                            <li>Tailwind CSS v4</li>
+                            <li>MySQL 8.x · Eloquent ORM</li>
+                            <li>Laravel Breeze (React)</li>
+                            <li>PHPUnit 12.x</li>
+                        </ul>
+                    </section>
+                    <section class="tech-group">
+                        <p class="eyebrow">AI &amp; orchestration</p>
+                        <h3>Intelligence</h3>
+                        <ul class="tech-list">
+                            <li>Gemini 1.5 Flash</li>
+                            <li>Heuristic fallback classifier</li>
+                            <li>SLA calculation engine</li>
+                            <li>Workflow state machine</li>
+                        </ul>
+                    </section>
+                </div>
+
+                <div class="hero-actions" style="margin-top: 2rem;">
+                    <a class="button button-primary" href="https://github.com/hasanuzzamanpriyam/SmartDesk"
                         target="_blank" rel="noreferrer">
                         View on GitHub <span aria-hidden="true">↗</span>
                     </a>
