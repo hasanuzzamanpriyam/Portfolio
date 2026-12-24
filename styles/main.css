@@ -432,6 +432,132 @@ button:focus-visible {
   display: none;
 }
 
+/* Topbar Navigation */
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    border-bottom: 1px solid var(--line);
+    background: var(--paper-deep);
+}
+
+.topbar-inner {
+    max-width: calc(var(--content-width) + var(--page-gutter) * 2);
+    margin: 0 auto;
+    padding: 0.85rem var(--page-gutter);
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.topbar-mark {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.topbar-mark:hover {
+    color: var(--vermilion);
+}
+
+.topbar-mark .mark-glyph {
+    display: grid;
+    width: 1.9rem;
+    height: 1.9rem;
+    place-items: center;
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 0.62rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    border-radius: var(--radius);
+}
+
+.topbar-mark .mark-label {
+    font-size: 0.72rem;
+}
+
+.topbar-nav {
+    display: flex;
+    gap: 0.5rem;
+    flex: 1 1 auto;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.topbar-nav a {
+    padding: 0.45rem 0.75rem;
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--graphite);
+    text-decoration: none;
+    border-radius: var(--radius);
+    transition: color 180ms var(--ease), background 180ms var(--ease);
+    white-space: nowrap;
+}
+
+.topbar-nav a:hover {
+    color: var(--ink);
+    background: var(--mist);
+}
+
+.topbar-nav a[aria-current="true"] {
+    color: var(--ink);
+    background: var(--vermilion-muted);
+}
+
+.topbar .theme-toggle {
+    position: static;
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+/* Mobile topbar adjustments */
+@media (max-width: 760px) {
+    .topbar-inner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.75rem;
+        padding: 0.75rem var(--page-gutter);
+    }
+
+    .topbar-mark {
+        order: 1;
+        justify-content: center;
+    }
+
+    .topbar-nav {
+        order: 2;
+        flex-direction: row;
+        overflow-x: auto;
+        scrollbar-width: none;
+        justify-content: flex-start;
+        padding-bottom: 0.5rem;
+        margin-bottom: -0.5rem;
+    }
+
+    .topbar-nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    .topbar .theme-toggle {
+        order: 3;
+        margin-left: 0;
+        justify-self: end;
+    }
+}
+
 /* Mobile theme toggle positioning */
 @media (max-width: 760px) {
   .theme-toggle {
