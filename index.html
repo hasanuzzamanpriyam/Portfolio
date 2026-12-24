@@ -69,6 +69,7 @@
                     <a href="#client-projects" data-section="client-projects">Client Projects</a>
                     <a href="#projects" data-section="projects">Projects</a>
                     <a href="#job-search-agent" data-section="job-search-agent">AI Job-Search Agent</a>
+                    <a href="#document-intelligence" data-section="document-intelligence">AI Document Intelligence</a>
                 </nav>
             </div>
 
@@ -663,6 +664,86 @@
 
                 <div class="hero-actions" style="margin-top: 2rem;">
                     <a class="button button-primary" href="https://github.com/hasanuzzamanpriyam/Job-Search-Agent"
+                        target="_blank" rel="noreferrer">
+                        View on GitHub <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </section>
+
+            <section id="document-intelligence" class="content-section reveal" aria-labelledby="document-intelligence-title">
+                <header class="section-heading">
+                    <span class="section-index" aria-hidden="true">06</span>
+                    <div>
+                        <p class="eyebrow">Open source · AI agent</p>
+                        <h2 id="document-intelligence-title">AI-Powered Document Intelligence System</h2>
+                    </div>
+                </header>
+                <p class="section-intro">A monorepo document-intelligence platform that uploads invoices and documents
+                    (PDF, images, spreadsheets), extracts structured invoice data with Gemini 1.5 Flash, validates and
+                    cross-verifies results, and enables keyword plus semantic search via pgvector. Built with
+                    TypeScript, Fastify, Next.js, PostgreSQL, Redis, and BullMQ.</p>
+
+                <div class="capability-grid">
+                    <article class="capability-card">
+                        <span class="card-index" aria-hidden="true">01</span>
+                        <h3>Multi-format document ingestion</h3>
+                        <p>Uploads invoices and documents as PDF, images, and spreadsheets. Scanned PDFs are rendered
+                            page-by-page via pdfjs-dist + @napi-rs/canvas, preprocessed with sharp, then run through
+                            Tesseract.js OCR — digital pages extract text directly; OCR runs only on pages with little or
+                            no embedded text.</p>
+                    </article>
+                    <article class="capability-card">
+                        <span class="card-index" aria-hidden="true">02</span>
+                        <h3>AI-powered extraction + validation</h3>
+                        <p>Gemini 1.5 Flash extracts structured invoice fields (number, supplier, customer, currency,
+                            line items, subtotal, tax, total). Shared validation checks line-item sums vs subtotal,
+                            subtotal + tax vs total, with strict null handling — missing values stay null instead of
+                            being coerced to defaults.</p>
+                    </article>
+                    <article class="capability-card">
+                        <span class="card-index" aria-hidden="true">03</span>
+                        <h3>Semantic + keyword search</h3>
+                        <p>Documents are searchable by keyword and semantic meaning. Gemini embeddings (normalized to
+                            768 dimensions) are stored in PostgreSQL 16 with pgvector, enabling vector similarity
+                        search alongside traditional text filtering.</p>
+                    </article>
+                    <article class="capability-card">
+                        <span class="card-index" aria-hidden="true">04</span>
+                        <h3>Async processing + real-time progress</h3>
+                        <p>BullMQ workers process uploads through the queue (progress 10→100 persisted to PostgreSQL),
+                        while the Next.js frontend auto-polls document status every 2–3 seconds. Users can submit manual
+                        field corrections and re-queue documents for reprocessing.</p>
+                    </article>
+                </div>
+
+                <div class="tech-groups" aria-label="Technical stack">
+                    <section class="tech-group">
+                        <p class="eyebrow">Built with</p>
+                        <h3>Stack</h3>
+                        <ul class="tech-list">
+                            <li>TypeScript</li>
+                            <li>Node.js · Fastify</li>
+                            <li>Next.js · React · Tailwind</li>
+                            <li>PostgreSQL 16 · pgvector</li>
+                            <li>Redis · BullMQ</li>
+                            <li>Turborepo · pnpm</li>
+                        </ul>
+                    </section>
+                    <section class="tech-group">
+                        <p class="eyebrow">AI &amp; OCR</p>
+                        <h3>Intelligence</h3>
+                        <ul class="tech-list">
+                            <li>Gemini 1.5 Flash</li>
+                            <li>Gemini embeddings</li>
+                            <li>Tesseract.js OCR</li>
+                            <li>Better Auth</li>
+                            <li>Swagger docs</li>
+                        </ul>
+                    </section>
+                </div>
+
+                <div class="hero-actions" style="margin-top: 2rem;">
+                    <a class="button button-primary" href="https://github.com/hasanuzzamanpriyam/AI-Powered-Document-Intelligence-System"
                         target="_blank" rel="noreferrer">
                         View on GitHub <span aria-hidden="true">↗</span>
                     </a>
