@@ -1007,6 +1007,29 @@ button:focus-visible {
     margin-top: 1.5rem;
 }
 
+/* Wide closing card: keeps an odd card count visually complete in the two-column grid */
+.client-project-card--wide .client-project-wide {
+    display: grid;
+    align-items: start;
+    gap: 1.25rem;
+    padding-top: 1.5rem;
+}
+
+.client-project-card--wide h3 {
+    margin-top: 0;
+}
+
+@media (min-width: 761px) {
+    .client-project-card--wide {
+        grid-column: 1 / -1;
+    }
+
+    .client-project-card--wide .client-project-wide {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+        column-gap: clamp(1.75rem, 4vw, 3rem);
+    }
+}
+
 .tech-groups {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
