@@ -5,11 +5,11 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-        content="Hasanuzzaman Priyam is a software engineer building reliable backend systems, RESTful APIs, and useful web experiences.">
+        content="Hasanuzzaman Priyam — Backend Software Engineer building Laravel backends, ERP systems, secure REST APIs, payment platforms and AI agents.">
     <script>
       (function() {
-        var theme = localStorage.getItem('theme');
-        var initialTheme = theme || 'light';
+        var theme = localStorage.getItem('portfolio-theme-v2');
+        var initialTheme = theme || 'dark';
         document.documentElement.dataset.theme = initialTheme;
       })();
     </script>
@@ -23,7 +23,7 @@
   gtag('config', 'G-1D6P6SDJJD');
 </script>
     <link rel="icon"
-        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2317202a'/%3E%3Ctext x='32' y='42' fill='%23f5f2ea' font-family='Georgia' font-size='28' text-anchor='middle'%3EHP%3C/text%3E%3C/svg%3E">
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b1117'/%3E%3Ctext x='32' y='42' fill='%232dd4bf' font-family='Arial' font-weight='bold' font-size='28' text-anchor='middle'%3EHP%3C/text%3E%3C/svg%3E">
     <title>Hasanuzzaman Priyam | Software Engineer</title>
     <link rel="stylesheet" href="./styles/main.css">
 </head>
@@ -31,88 +31,49 @@
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <div class="site-shell">
-        <aside class="dossier-rail" aria-label="Portfolio identity">
-            <div class="rail-top">
-                <div class="rail-head">
-                    <a class="rail-mark" href="#top" aria-label="Back to top">
-                        <span class="mark-glyph" aria-hidden="true">HP</span>
-                        <span class="mark-label">Engineering dossier</span>
-                    </a>
-
-                    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Toggle theme">
-                      <svg class="icon-sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-                      <svg class="icon-moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-                    </button>
-                </div>
-
-                <div class="rail-identity">
-                    <div class="portrait-frame">
-                        <img src="./assets/images/circular_avatar.png" alt="MD Hasanuzzaman Priyam" width="160"
-                            height="160">
-                    </div>
-                    <p class="rail-name">Hasanuzzaman Priyam</p>
-                </div>
-                <p class="rail-role">Software Engineer</p>
-                <a class="email-link" href="mailto:h.priyam1999@gmail.com">h.priyam1999@gmail.com</a>
-                <p class="rail-bio-compact">I architect scalable backend systems and secure RESTful APIs, with a strong focus on Laravel, database optimization, and building maintainable enterprise solutions.</p>
-
-                <button class="rail-menu-toggle" type="button" aria-expanded="false" aria-controls="rail-nav">
-                    <span class="rail-menu-label">Sections</span>
-                    <span class="rail-menu-current" data-nav-current>Overview</span>
-                    <svg class="rail-menu-chevron" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <polyline points="6 9 12 15 18 9" />
-                    </svg>
-                </button>
-
-                <nav id="rail-nav" class="rail-nav" aria-label="Portfolio sections">
-                    <div class="rail-nav-group" role="group" aria-labelledby="rail-group-portfolio">
-                        <p class="rail-nav-label" id="rail-group-portfolio">Portfolio</p>
-                        <a href="#top" data-section="top" aria-current="true">Overview</a>
-                        <a href="#capabilities" data-section="capabilities">Capabilities</a>
-                        <a href="#experience" data-section="experience">Experience</a>
-                        <a href="#client-projects" data-section="client-projects">Client Projects</a>
-                        <a href="#projects" data-section="projects">Projects</a>
-                    </div>
-                    <div class="rail-nav-group" role="group" aria-labelledby="rail-group-ai">
-                        <p class="rail-nav-label" id="rail-group-ai">AI projects</p>
-                        <a href="#job-search-agent" data-section="job-search-agent">AI Job-Search Agent</a>
-                        <a href="#document-intelligence" data-section="document-intelligence">AI Document Intelligence</a>
-                        <a href="#customer-support-agent" data-section="customer-support-agent">AI Customer Support Agent</a>
-                        <a href="#smartdesk" data-section="smartdesk">SmartDesk Service Desk</a>
-                    </div>
-                </nav>
-            </div>
-
-            <div class="rail-footer">
-                <p class="rail-location">Rajshahi, Bangladesh</p>
-            </div>
-        </aside>
-
-        <main id="main-content" class="reading-column">
-            <div class="availability-dock">
+    <header class="site-header" id="site-header">
+        <div class="header-inner">
+            <a class="logo" href="#top" aria-label="Hasanuzzaman Priyam — back to top">HP<span class="logo-dot">.</span></a>
+            <nav class="main-nav" id="main-nav" aria-label="Portfolio sections">
+                <a href="#capabilities" data-section="capabilities">Capabilities</a>
+                <a href="#experience" data-section="experience">Experience</a>
+                <a href="#client-projects" data-section="client-projects">Client Work</a>
+                <a href="#projects" data-section="projects">Projects</a>
+                <a href="#job-search-agent" data-section="job-search-agent">AI Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="header-actions">
                 <p class="availability-badge"><span class="status-dot" aria-hidden="true"></span>Available for new work</p>
+                <button class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true" title="Toggle theme">
+                    <svg class="icon-sun" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <input class="menu-check" type="checkbox" id="menu-check" aria-label="Toggle menu">
+                <label class="menu-toggle" for="menu-check" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </label>
             </div>
+        </div>
+    </header>
 
-            <section id="top" class="hero reveal" aria-labelledby="hero-title">
-                <p class="hero-kicker entrance-1"><span class="kicker-rule" aria-hidden="true"></span>Software engineering
-                    portfolio</p>
-                <h1 id="hero-title"><span class="hero-name entrance-2">Hasanuzzaman</span> <span
-                        class="hero-name hero-name-accent entrance-3">Priyam</span></h1>
-                <p class="hero-intro entrance-4">Backend Software Engineer with 3+ years experience developing enterprise ERP systems, secure REST APIs, payment gateway integrations, biometric attendance solutions, and cross-platform desktop applications. Skilled in PHP, Laravel, CodeIgniter, JavaScript, Electron, MySQL, PostgreSQL, and backend architecture with a strong focus on performance, scalability, security, and maintainable software design.</p>
+    <main id="main-content" class="page">
+<section id="top" class="hero" aria-labelledby="hero-title">
+                <div class="hero-grid">
+                    <div class="hero-copy">
+                <p class="hero-kicker"><span class="kicker-rule" aria-hidden="true"></span>Backend Software Engineer · Rajshahi, Bangladesh</p>
+                <h1 id="hero-title"><span class="hero-name">Hasanuzzaman</span> <span
+                        class="hero-name hero-name-accent">Priyam</span></h1>
+                        <p class="hero-lead">I build <strong>Laravel backends</strong>, <strong>ERP systems</strong> and <strong>AI agents</strong> that ship.</p>
+                <p class="hero-intro">Backend Software Engineer with 3+ years experience developing enterprise ERP systems, secure REST APIs, payment gateway integrations, biometric attendance solutions, and cross-platform desktop applications. Skilled in PHP, Laravel, CodeIgniter, JavaScript, Electron, MySQL, PostgreSQL, and backend architecture with a strong focus on performance, scalability, security, and maintainable software design.</p>
 
                 <div class="hero-actions">
-                    <a class="button button-primary entrance-5" href="./assets/Hasanuzzaman_Priyam.pdf" target="_blank"
-                        rel="noreferrer">Download Resume <span aria-hidden="true">↗</span></a>
-                    <a class="button button-secondary entrance-6" href="https://github.com/hasanuzzamanpriyam" target="_blank"
-                        rel="noreferrer">View GitHub <span aria-hidden="true">↗</span></a>
-                    <a class="button button-tertiary entrance-7" href="https://www.linkedin.com/in/hasanuzzaman-priyam/"
-                        target="_blank" rel="noreferrer">View LinkedIn <span aria-hidden="true">↗</span></a>
-                </div>
+                            <a class="button button-primary" href="#client-projects">View my work <span aria-hidden="true">→</span></a>
+                            <a class="button button-secondary" href="./assets/Hasanuzzaman_Priyam.pdf" target="_blank" rel="noreferrer">Download résumé <span aria-hidden="true">↗</span></a>
+                            <a class="button button-ghost" href="https://github.com/hasanuzzamanpriyam" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                            <a class="button button-ghost" href="https://www.linkedin.com/in/hasanuzzaman-priyam/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                        </div>
 
-                <dl class="hero-meta entrance-8">
+                        <dl class="hero-meta">
                     <div>
                         <dt>Focus</dt>
                         <dd>Backend &amp; API development</dd>
@@ -126,22 +87,60 @@
                         <dd>Reliable, reusable code</dd>
                     </div>
                 </dl>
+                    </div>
+                    <div class="hero-visual" aria-hidden="true">
+                        <div class="portrait-ring">
+                            <img src="./assets/images/circular_avatar.png" alt="" width="420" height="420">
+                        </div>
+                        <span class="orbit-chip chip-laravel">Laravel</span>
+                        <span class="orbit-chip chip-api">&lt;/&gt; REST APIs</span>
+                        <span class="orbit-chip chip-payments">Payments</span>
+                        <span class="orbit-chip chip-ai">AI Agents</span>
+                    </div>
+                </div>
 
-                <div class="signal-strip entrance-9" aria-label="Selected impact signals">
-                    <div class="signal signal-entrance">
+                <div class="signal-strip" aria-label="Selected impact signals">
+                    <div class="signal">
                         <strong data-value="99.9">99.9%</strong>
                         <span class="signal-rule">uptime on a transaction platform</span>
                     </div>
-                    <div class="signal signal-entrance">
+                    <div class="signal">
                         <strong data-value="35">35%</strong>
                         <span class="signal-rule">faster API response time</span>
                     </div>
-                    <div class="signal signal-entrance">
+                    <div class="signal">
                         <strong data-value="500">500+</strong>
                         <span class="signal-rule">daily medical records handled</span>
                     </div>
                 </div>
             </section>
+            <section class="featured reveal" aria-labelledby="featured-title">
+                <div class="featured-head">
+                    <p class="eyebrow" id="featured-title">Featured AI projects</p>
+                    <a class="featured-all" href="#projects">View all projects <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="featured-grid">
+                    <a class="featured-card" href="#job-search-agent">
+                        <span class="featured-arrow" aria-hidden="true">↗</span>
+                        <h3>AI Job-Search Agent</h3>
+                        <p>Finds live jobs, scores them honestly against your résumé, and drafts tailored applications — sent only after you approve.</p>
+                        <ul class="tag-list"><li>Python</li><li>SQLite</li><li>SMTP / IMAP</li></ul>
+                    </a>
+                    <a class="featured-card" href="#document-intelligence">
+                        <span class="featured-arrow" aria-hidden="true">↗</span>
+                        <h3>Document Intelligence</h3>
+                        <p>OCR + LLM pipeline that extracts, validates and semantically searches invoices and documents.</p>
+                        <ul class="tag-list"><li>TypeScript</li><li>Gemini</li><li>pgvector</li></ul>
+                    </a>
+                    <a class="featured-card" href="#smartdesk">
+                        <span class="featured-arrow" aria-hidden="true">↗</span>
+                        <h3>SmartDesk</h3>
+                        <p>AI-powered service desk with hybrid triage, a dynamic SLA engine and an audited ticket workflow.</p>
+                        <ul class="tag-list"><li>Laravel 12</li><li>React</li><li>MySQL</li></ul>
+                    </a>
+                </div>
+            </section>
+
 
             <section id="capabilities" class="content-section reveal" aria-labelledby="capabilities-title">
                 <header class="section-heading">
@@ -181,38 +180,86 @@
                     </article>
                 </div>
 
-                <div class="tech-groups" aria-label="Technical stack">
+                <div class="tech-groups tech-groups--skills" aria-label="Technical stack">
+                    <section class="tech-group tech-group--featured">
+                        <p class="eyebrow">AI &amp; Automation</p>
+                        <h3>Build agents</h3>
+                        <ul class="tech-list">
+                            <li>AI Agent Development</li>
+                            <li>OpenAI LLM API</li>
+                            <li>Tool Calling &amp; Function Execution</li>
+                            <li>Prompt Engineering</li>
+                            <li>AI-Assisted Development Workflows</li>
+                            <li>LangGraph</li>
+                        </ul>
+                    </section>
                     <section class="tech-group">
                         <p class="eyebrow">Languages</p>
                         <h3>Build with</h3>
                         <ul class="tech-list">
-                            <li>JavaScript</li>
                             <li>PHP</li>
-                            <li>Golang</li>
+                            <li>JavaScript</li>
+                            <li>TypeScript</li>
+                            <li>Go</li>
                             <li>Python</li>
+                            <li>SQL</li>
                         </ul>
                     </section>
                     <section class="tech-group">
-                        <p class="eyebrow">Frameworks &amp; platforms</p>
+                        <p class="eyebrow">Frameworks &amp; Platforms</p>
                         <h3>Ship with</h3>
                         <ul class="tech-list">
-                            <li>jQuery</li>
-                            <li>Ajax</li>
+                            <li>Laravel</li>
+                            <li>CodeIgniter</li>
                             <li>React</li>
+                            <li>Next.js</li>
                             <li>Node.js</li>
                             <li>Express.js</li>
-                            <li>Laravel</li>
-                            <li>Fiber</li>
+                            <li>Electron</li>
                             <li>Flask</li>
+                            <li>FastAPI</li>
+                            <li>Fiber</li>
+                            <li>jQuery</li>
+                            <li>Ajax</li>
                         </ul>
                     </section>
                     <section class="tech-group">
-                        <p class="eyebrow">Data</p>
+                        <p class="eyebrow">Backend</p>
+                        <h3>Architect with</h3>
+                        <ul class="tech-list">
+                            <li>REST APIs</li>
+                            <li>JWT</li>
+                            <li>OAuth</li>
+                            <li>RBAC</li>
+                            <li>MVC</li>
+                            <li>Queues</li>
+                            <li>Cron Jobs</li>
+                            <li>Payment Gateway Integration</li>
+                        </ul>
+                    </section>
+                    <section class="tech-group">
+                        <p class="eyebrow">Databases</p>
                         <h3>Model with</h3>
                         <ul class="tech-list">
                             <li>MySQL</li>
                             <li>PostgreSQL</li>
                             <li>MongoDB</li>
+                        </ul>
+                    </section>
+                    <section class="tech-group">
+                        <p class="eyebrow">Tools &amp; Workflow</p>
+                        <h3>Deliver with</h3>
+                        <ul class="tech-list">
+                            <li>Git</li>
+                            <li>GitHub</li>
+                            <li>Postman</li>
+                            <li>PHPUnit</li>
+                            <li>CI/CD</li>
+                            <li>Docker</li>
+                            <li>Antigravity CLI</li>
+                            <li>Copilot</li>
+                            <li>OpenCode</li>
+                            <li>Codex</li>
                         </ul>
                     </section>
                 </div>
@@ -244,17 +291,12 @@
                             </p>
                         </div>
                         <ul>
-                            <li>Contributing to the development and maintenance of large-scale business applications
-                                including e-commerce, POS, CRM, and CMS platforms.</li>
-                            <li>Designing and implementing new features to enhance system functionality and user
-                                experience.</li>
-                            <li>Identifying, debugging, and resolving complex issues in existing applications.</li>
-                            <li>Refactoring legacy code to improve performance, scalability, and maintainability.</li>
-                            <li>Actively participating in code optimization and feature refinement.</li>
-                            <li>Collaborating with cross-functional teams to deliver stable and efficient solutions.
-                            </li>
-                            <li>Writing clean, reusable, and secure backend code following Laravel best practices.</li>
-                            <li>Supporting ongoing system improvements and production issue resolution.</li>
+                            <li>Develop and maintain enterprise ERP applications supporting e-commerce, POS, CRM, CMS, server management, employee attendance, and productivity management.</li>
+                            <li>Architected <strong>PayTic</strong>, a centralized payment gateway integrating 9 processors (bKash, Nagad, Stripe, PayPal, Adyen, Braintree, Whop, Helcim, Heleket) behind a unified REST API serving 4 external applications, with automatic financial synchronization into the ERP.</li>
+                            <li>Designed and developed <strong>TimeSync</strong>, a cross-platform desktop productivity tracking application integrated with the ERP through secure REST APIs — 6 modules covering attendance, screenshots, activity monitoring, offline synchronization, task synchronization, and desktop notifications.</li>
+                            <li>Integrated ZKTeco F28 biometric attendance devices with the ERP, enabling automated attendance synchronization and centralized attendance management for 25 employees.</li>
+                            <li>Built keyboard/mouse activity monitoring, idle detection, automated work-session tracking, and offline data synchronization with automatic background sync after network restoration.</li>
+                            <li>Integrated the OpenAI LLM API into the enterprise ERP to automate task and project management — users create, update, delete, and assign resources through AI prompts — alongside role-based task visibility and backend performance, scalability, and maintainability improvements.</li>
                         </ul>
                     </article>
 
@@ -448,7 +490,7 @@
                         </div>
                     </article>
 
-                    <article class="client-project-card" style="--accent-color: var(--vermilion);">
+                    <article class="client-project-card" style="--accent-color: #fb7185;">
                         <span class="card-index">04</span>
                         <h3>eShoper — E-commerce Marketplace</h3>
                         <p class="project-stack">Online Shopping · Multi-category Marketplace</p>
@@ -501,7 +543,7 @@
                     <article class="client-project-card" style="--accent-color: #f97316;">
                         <span class="card-index">06</span>
                         <h3>PayTic — Centralized Payment Gateway Platform</h3>
-                        <p class="project-stack">PHP, MySQL, RESTful API, Webhooks, Payment Gateways (bKash, Nagad, Stripe, PayPal, Adyen, Braintree)</p>
+                        <p class="project-stack">PHP, MySQL, RESTful API, Webhooks, Payment Gateways (bKash, Nagad, Stripe, PayPal, Adyen, Braintree, Whop, Helcim, Heleket)</p>
                         <p>Architected and built a centralized multi-gateway payment orchestration platform unifying 9 local and international payment processors into a single standardized RESTful API serving 4 external client applications.</p>
                         <ul>
                             <li>Implemented secure webhook verification, idempotent transaction handling, and automated financial reconciliation to prevent duplicate charges and ensure real-time payment status synchronization.</li>
@@ -704,7 +746,7 @@
                     </section>
                 </div>
 
-                <div class="hero-actions" style="margin-top: 2rem;">
+                <div class="hero-actions section-actions">
                     <a class="button button-primary" href="https://github.com/hasanuzzamanpriyam/Job-Search-Agent"
                         target="_blank" rel="noreferrer">
                         View on GitHub <span aria-hidden="true">↗</span>
@@ -784,7 +826,7 @@
                     </section>
                 </div>
 
-                <div class="hero-actions" style="margin-top: 2rem;">
+                <div class="hero-actions section-actions">
                     <a class="button button-primary" href="https://github.com/hasanuzzamanpriyam/AI-Powered-Document-Intelligence-System"
                         target="_blank" rel="noreferrer">
                         View on GitHub <span aria-hidden="true">↗</span>
@@ -860,7 +902,7 @@
                     </section>
                 </div>
 
-                <div class="hero-actions" style="margin-top: 2rem;">
+                <div class="hero-actions section-actions">
                     <a class="button button-primary" href="https://github.com/hasanuzzamanpriyam/Customer-Suppor-Agent"
                         target="_blank" rel="noreferrer">
                         View on GitHub <span aria-hidden="true">↗</span>
@@ -938,11 +980,23 @@
                     </section>
                 </div>
 
-                <div class="hero-actions" style="margin-top: 2rem;">
+                <div class="hero-actions section-actions">
                     <a class="button button-primary" href="https://github.com/hasanuzzamanpriyam/SmartDesk"
                         target="_blank" rel="noreferrer">
                         View on GitHub <span aria-hidden="true">↗</span>
                     </a>
+                </div>
+            </section>
+
+            
+            <section id="contact" class="contact-cta reveal" aria-labelledby="contact-title">
+                <p class="eyebrow">Next step</p>
+                <h2 id="contact-title">Have a backend, ERP or AI-agent problem?</h2>
+                <p>I am available for new work and reply fastest by email. Tell me what you are building — I will tell you honestly how I would approach it.</p>
+                <div class="hero-actions contact-actions">
+                    <a class="button button-primary" href="mailto:h.priyam1999@gmail.com">h.priyam1999@gmail.com</a>
+                    <a class="button button-secondary" href="./assets/Hasanuzzaman_Priyam.pdf" target="_blank" rel="noreferrer">Download résumé <span aria-hidden="true">↗</span></a>
+                    <a class="button button-ghost" href="https://www.linkedin.com/in/hasanuzzaman-priyam/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
                 </div>
             </section>
 
@@ -954,8 +1008,7 @@
                 </div>
                 <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
             </footer>
-        </main>
-    </div>
+    </main>
 
     <script src="./script.js" defer></script>
 </body>
