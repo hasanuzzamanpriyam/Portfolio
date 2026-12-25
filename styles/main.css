@@ -325,9 +325,18 @@ button:focus-visible {
     display: none;
 }
 
+.rail-menu-label {
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+
 .rail-menu-current {
+    min-width: 0;
     margin-left: auto;
+    overflow: hidden;
     color: var(--vermilion);
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 .rail-nav {
@@ -419,6 +428,7 @@ button:focus-visible {
     z-index: 20;
     display: flex;
     justify-content: flex-end;
+    align-items: flex-start;
     height: 0;
     pointer-events: none;
 }
@@ -585,6 +595,13 @@ button:focus-visible {
     justify-content: center;
     min-height: calc(100vh - 6rem);
     padding-bottom: 4rem;
+}
+
+/* Narrow desktop rail: clear the pinned top-right badge above the hero kicker */
+@media (min-width: 761px) and (max-width: 840px) {
+    .hero {
+        padding-top: 2.6rem;
+    }
 }
 
 .hero-kicker {

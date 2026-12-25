@@ -37,6 +37,7 @@ Approach: a zero-height sticky dock inside the reading column.
     z-index: 20;
     display: flex;
     justify-content: flex-end;
+    align-items: flex-start;
     height: 0;
     pointer-events: none;
 }
@@ -65,6 +66,8 @@ Approach: a zero-height sticky dock inside the reading column.
 - The dock spans the reading-column content box, so the badge's right edge aligns with the content column's right edge at every viewport width.
 - Because it sticks within the reading column (which spans the whole page), it stays pinned at `top: 1rem` while scrolling.
 - On mobile (≤760px) it sits at the top-right of the content below the rail and pins to the viewport top only after the rail has scrolled away, so it never covers the rail's theme toggle.
+- `.availability-dock` uses `align-items: flex-start` so the zero-height flex line never squashes the badge's padding.
+- At narrow desktop widths (761–840px) the hero adds `padding-top: 2.6rem` so the hero kicker clears the pinned badge, mirroring the mobile clearance.
 - Uses existing CSS variables; dark theme follows automatically.
 - Static informational text, no live region; dot is `aria-hidden`.
 
