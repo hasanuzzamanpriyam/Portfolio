@@ -399,25 +399,54 @@ button:focus-visible {
     line-height: 1.45;
 }
 
-.availability {
+.availability-dock {
+    position: sticky;
+    top: 1rem;
+    z-index: 20;
     display: flex;
+    justify-content: flex-end;
+    height: 0;
+    pointer-events: none;
+}
+
+.availability-badge {
+    display: inline-flex;
     align-items: center;
     gap: 0.5rem;
+    margin: 0;
+    padding: 0.44rem 0.85rem;
+    background: var(--white);
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    box-shadow: var(--shadow-strong);
     color: var(--ink);
     font-family: var(--sans);
-    font-size: 0.78rem;
+    font-size: 0.76rem;
     font-weight: 700;
-    letter-spacing: 0;
-    text-transform: none;
+    line-height: 1.2;
+    white-space: nowrap;
+    pointer-events: auto;
+    animation: availabilityIn 600ms var(--ease) 200ms both;
 }
 
 .status-dot {
+    position: relative;
+    flex: 0 0 auto;
     width: 0.55rem;
     height: 0.55rem;
     background: var(--teal);
     border: 2px solid var(--white);
     border-radius: 50%;
     box-shadow: 0 0 0 1px var(--teal);
+}
+
+.status-dot::after {
+    position: absolute;
+    inset: -3px;
+    border: 1px solid var(--teal);
+    border-radius: 50%;
+    content: "";
+    animation: statusPing 2400ms var(--ease) infinite;
 }
 
 .rail-location {
@@ -1227,6 +1256,16 @@ button:focus-visible {
   100% { transform: scale(1); }
 }
 
+@keyframes statusPing {
+  0% { transform: scale(0.9); opacity: 0.75; }
+  70%, 100% { transform: scale(2.6); opacity: 0; }
+}
+
+@keyframes availabilityIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
 /* Entrance Stagger Delays */
 .entrance-1 { animation: fadeInUp 650ms var(--ease) forwards; animation-delay: 0ms; opacity: 0; }
 .entrance-2 { animation: fadeInUp 650ms var(--ease) forwards; animation-delay: 80ms; opacity: 0; }
@@ -1626,6 +1665,13 @@ button:focus-visible {
 
   .experience-entry .entry-marker.pulse {
     animation: none !important;
+  }
+
+  .availability-badge,
+  .status-dot::after {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
   }
 
   .theme-toggle {
