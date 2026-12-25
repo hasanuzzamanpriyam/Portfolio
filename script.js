@@ -49,19 +49,25 @@
   // SCROLL SPY (ACTIVE NAV)
   // ============================================
   const sectionLinks = Array.from(document.querySelectorAll('[data-section]'));
+  const menuCurrent = document.querySelector('[data-nav-current]');
   const sections = sectionLinks
     .map((link) => document.getElementById(link.dataset.section))
     .filter(Boolean);
 
   function setActiveSection(sectionId) {
+    let activeLabel = '';
     sectionLinks.forEach((link) => {
       const isActive = link.dataset.section === sectionId;
       if (isActive) {
         link.setAttribute('aria-current', 'true');
+        activeLabel = link.textContent.trim();
       } else {
         link.removeAttribute('aria-current');
       }
     });
+    if (menuCurrent && activeLabel) {
+      menuCurrent.textContent = activeLabel;
+    }
   }
 
   sectionLinks.forEach((link) => {
@@ -96,6 +102,44 @@
 
     window.addEventListener('scroll', updateSectionFromScroll, { passive: true });
     updateSectionFromScroll();
+  }
+
+  // ============================================
+  // MOBILE SECTION MENU
+  // ============================================
+  const railNav = document.getElementById('rail-nav');
+  const menuToggle = document.querySelector('.rail-menu-toggle');
+  const desktopNavQuery = window.matchMedia('(min-width: 761px)');
+
+  function setMenuOpen(isOpen) {
+    if (!railNav || !menuToggle) return;
+    railNav.classList.toggle('is-open', isOpen);
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+  }
+
+  if (railNav && menuToggle) {
+    menuToggle.addEventListener('click', () => {
+      setMenuOpen(!railNav.classList.contains('is-open'));
+    });
+
+    railNav.addEventListener('click', (event) => {
+      if (event.target.closest('a')) {
+        setMenuOpen(false);
+      }
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && railNav.classList.contains('is-open')) {
+        setMenuOpen(false);
+        menuToggle.focus();
+      }
+    });
+
+    desktopNavQuery.addEventListener?.('change', (event) => {
+      if (event.matches) {
+        setMenuOpen(false);
+      }
+    });
   }
 
   // ============================================
