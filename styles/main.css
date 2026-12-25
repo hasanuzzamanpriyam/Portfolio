@@ -307,6 +307,20 @@ button:focus-visible {
     color: var(--vermilion);
 }
 
+.rail-bio-compact {
+    display: -webkit-box;
+    max-width: 36ch;
+    margin: 0.55rem 0 0;
+    overflow: hidden;
+    color: var(--graphite);
+    font-family: var(--sans);
+    font-size: 0.72rem;
+    line-height: 1.5;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+}
+
 .rail-menu-toggle {
     display: none;
 }
@@ -500,7 +514,7 @@ button:focus-visible {
 }
 
 /* Short desktop viewports: keep all section links visible without rail scroll */
-@media (max-height: 650px) and (min-width: 761px) {
+@media (max-height: 700px) and (min-width: 761px) {
     .dossier-rail {
         gap: 0.8rem;
         padding-top: 0.9rem;
@@ -528,6 +542,10 @@ button:focus-visible {
         margin-top: 0.45rem;
     }
 
+    .rail-bio-compact {
+        display: none;
+    }
+
     .rail-nav {
         gap: 0.55rem;
         margin-top: 0.8rem;
@@ -545,6 +563,12 @@ button:focus-visible {
 
     .rail-location {
         display: none;
+    }
+}
+
+@media (min-height: 651px) and (max-height: 700px) and (min-width: 761px) {
+    .rail-bio-compact {
+        display: -webkit-box;
     }
 }
 
@@ -1483,6 +1507,7 @@ button:focus-visible {
 
     .hero {
         min-height: auto;
+        padding-top: 2.6rem;
         padding-bottom: 3rem;
     }
 
