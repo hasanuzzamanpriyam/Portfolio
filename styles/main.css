@@ -149,17 +149,18 @@ button:focus-visible {
 }
 
 .dossier-rail {
-  position: sticky;
-  top: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  height: 100vh;
-  padding: clamp(1.5rem, 3vw, 2.75rem);
-  overflow-y: auto;
-  background: var(--paper-deep);
-  border-right: 1px solid var(--line);
-  backdrop-filter: blur(14px);
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.25rem;
+    height: 100vh;
+    padding: clamp(1rem, 1.8vw, 1.6rem) clamp(1.5rem, 3vw, 2.75rem);
+    overflow-y: auto;
+    background: var(--paper-deep);
+    border-right: 1px solid var(--line);
+    backdrop-filter: blur(14px);
 }
 
 .dossier-rail::after {
@@ -177,12 +178,18 @@ button:focus-visible {
     flex-direction: column;
 }
 
+.rail-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.35rem;
+}
+
 .rail-mark {
     display: inline-flex;
     align-items: center;
-    align-self: flex-start;
     gap: 0.65rem;
-    margin-bottom: 2.5rem;
     font-family: var(--mono);
     font-size: 0.68rem;
     letter-spacing: 0.08em;
@@ -206,23 +213,29 @@ button:focus-visible {
     letter-spacing: 0.02em;
 }
 
+.rail-identity {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+}
+
 .portrait-frame {
-  position: relative;
-  width: 8.5rem;
-  height: 8.5rem;
-  margin-bottom: 1.8rem;
-  padding: 0.45rem;
-  background: var(--white);
-  border: 1px solid var(--line-strong);
-  box-shadow: var(--shadow-strong);
+    position: relative;
+    flex: 0 0 auto;
+    width: 4.25rem;
+    height: 4.25rem;
+    padding: 0.3rem;
+    background: var(--white);
+    border: 1px solid var(--line-strong);
+    box-shadow: var(--shadow-strong);
 }
 
 .portrait-frame::after {
     position: absolute;
-    right: -7px;
-    bottom: -7px;
-    width: 1.15rem;
-    height: 1.15rem;
+    right: -5px;
+    bottom: -5px;
+    width: 0.75rem;
+    height: 0.75rem;
     background: var(--vermilion);
     content: "";
 }
@@ -244,7 +257,6 @@ button:focus-visible {
 .project-number,
 .project-kind,
 .rail-role,
-.rail-stack,
 .rail-nav a,
 .entry-current,
 .client-project-card .project-stack,
@@ -262,37 +274,29 @@ button:focus-visible {
 }
 
 .rail-name {
-    max-width: 13ch;
+    min-width: 0;
     margin: 0;
     font-family: var(--serif);
-    font-size: clamp(1.85rem, 4vw, 2.55rem);
+    font-size: clamp(1.4rem, 1.7vw, 1.6rem);
     font-weight: 500;
-    line-height: 0.98;
+    line-height: 1;
     letter-spacing: -0.045em;
 }
 
 .rail-role {
-  margin: 0.75rem 0 1rem;
+  margin: 0.7rem 0 0;
   color: var(--teal);
-  font-size: 0.82rem;
-  letter-spacing: 0.12em;
-}
-
-.rail-bio {
-    max-width: 29ch;
-    margin: 0;
-    color: var(--graphite);
-    font-size: 0.9rem;
-    line-height: 1.65;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
 }
 
 .email-link {
     display: inline-block;
     width: fit-content;
-    margin-top: 1.2rem;
+    margin-top: 0.3rem;
     color: var(--ink);
     font-family: var(--mono);
-    font-size: 0.72rem;
+    font-size: 0.66rem;
     text-decoration: underline;
     text-decoration-color: var(--vermilion);
     text-decoration-thickness: 2px;
@@ -303,20 +307,56 @@ button:focus-visible {
     color: var(--vermilion);
 }
 
+.rail-menu-toggle {
+    display: none;
+}
+
+.rail-menu-current {
+    margin-left: auto;
+    color: var(--vermilion);
+}
+
 .rail-nav {
     display: grid;
-    gap: 0.2rem;
-    margin-top: 2.8rem;
-    padding-top: 1.2rem;
+    gap: 0.8rem;
+    margin-top: 1.35rem;
+    padding-top: 1rem;
     border-top: 1px solid var(--line-strong);
+}
+
+.rail-nav-group {
+    display: grid;
+    gap: 0.05rem;
+}
+
+.rail-nav-label {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0 0 0.25rem;
+    color: var(--graphite);
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.rail-nav-label::after {
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+    content: "";
 }
 
 .rail-nav a {
     position: relative;
-    padding: 0.55rem 0 0.55rem 1.15rem;
+    padding: 0.3rem 0 0.3rem 1.05rem;
     color: var(--graphite);
-    font-size: 0.78rem;
+    font-size: 0.72rem;
     font-weight: 650;
+    line-height: 1.25;
+    letter-spacing: 0.08em;
     text-decoration: none;
     transition: color 180ms var(--ease), transform 180ms var(--ease);
 }
@@ -352,8 +392,9 @@ button:focus-visible {
 
 .rail-footer {
     display: grid;
-    gap: 0.35rem;
-    padding-top: 1.5rem;
+    gap: 0.3rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid var(--line);
     color: var(--graphite);
     line-height: 1.45;
 }
@@ -379,20 +420,17 @@ button:focus-visible {
     box-shadow: 0 0 0 1px var(--teal);
 }
 
-.rail-location,
-.rail-stack {
-  margin: 0;
-  font-size: 0.64rem;
-  font-weight: 600;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
+.rail-location {
+    margin: 0;
+    font-size: 0.64rem;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
 }
 
 /* Theme Toggle */
 .theme-toggle {
-  position: absolute;
-  top: clamp(1.5rem, 3vw, 2.75rem);
-  right: clamp(1.5rem, 3vw, 2.75rem);
+  flex: 0 0 auto;
   width: 2.5rem;
   height: 2.5rem;
   display: grid;
@@ -432,15 +470,53 @@ button:focus-visible {
   display: none;
 }
 
-/* Mobile theme toggle positioning */
-@media (max-width: 760px) {
-  .theme-toggle {
-    position: static;
-    justify-self: end;
-    grid-column: 3;
-    grid-row: 1;
-    margin-top: 0;
-  }
+/* Short desktop viewports: keep all section links visible without rail scroll */
+@media (max-height: 650px) and (min-width: 761px) {
+    .dossier-rail {
+        gap: 0.8rem;
+        padding-top: 0.9rem;
+        padding-bottom: 0.9rem;
+    }
+
+    .rail-head {
+        margin-bottom: 0.8rem;
+    }
+
+    .rail-identity {
+        gap: 0.75rem;
+    }
+
+    .portrait-frame {
+        width: 3.5rem;
+        height: 3.5rem;
+    }
+
+    .rail-name {
+        font-size: 1.3rem;
+    }
+
+    .rail-role {
+        margin-top: 0.45rem;
+    }
+
+    .rail-nav {
+        gap: 0.55rem;
+        margin-top: 0.8rem;
+        padding-top: 0.7rem;
+    }
+
+    .rail-nav a {
+        padding-top: 0.24rem;
+        padding-bottom: 0.24rem;
+    }
+
+    .rail-footer {
+        padding-top: 0.6rem;
+    }
+
+    .rail-location {
+        display: none;
+    }
 }
 
 .reading-column {

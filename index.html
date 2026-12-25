@@ -34,51 +34,60 @@
     <div class="site-shell">
         <aside class="dossier-rail" aria-label="Portfolio identity">
             <div class="rail-top">
-                <a class="rail-mark" href="#top" aria-label="Back to top">
-                    <span class="mark-glyph" aria-hidden="true">HP</span>
-                    <span class="mark-label">Engineering dossier</span>
-                </a>
+                <div class="rail-head">
+                    <a class="rail-mark" href="#top" aria-label="Back to top">
+                        <span class="mark-glyph" aria-hidden="true">HP</span>
+                        <span class="mark-label">Engineering dossier</span>
+                    </a>
 
-                <button class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Toggle theme">
-                  <svg class="icon-sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-                  <svg class="icon-moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-                </button>
-
-                <div class="portrait-frame">
-                    <img src="./assets/images/circular_avatar.png" alt="MD Hasanuzzaman Priyam" width="160"
-                        height="160">
+                    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Toggle theme">
+                      <svg class="icon-sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                      <svg class="icon-moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </button>
                 </div>
 
-                <p class="eyebrow">Portfolio / 2026</p>
-                <p class="rail-name">Hasanuzzaman Priyam</p>
-                <a class="email-link" href="mailto:h.priyam1999@gmail.com">h.priyam1999@gmail.com</a>
+                <div class="rail-identity">
+                    <div class="portrait-frame">
+                        <img src="./assets/images/circular_avatar.png" alt="MD Hasanuzzaman Priyam" width="160"
+                            height="160">
+                    </div>
+                    <p class="rail-name">Hasanuzzaman Priyam</p>
+                </div>
                 <p class="rail-role">Software Engineer</p>
-                <p class="rail-bio">Backend Software Engineer with experience developing enterprise ERP systems, secure
-                    REST APIs, payment gateway
-                    integrations, biometric attendance solutions, and cross-platform desktop applications. Skilled in
-                    PHP, Laravel,
-                    CodeIgniter, JavaScript, Electron, MySQL, PostgreSQL, and backend architecture with a strong focus
-                    on
-                    performance, scalability,
-                    security, and maintainable software design.</p>
+                <a class="email-link" href="mailto:h.priyam1999@gmail.com">h.priyam1999@gmail.com</a>
 
-                <nav class="rail-nav" aria-label="Portfolio sections">
-                    <a href="#top" data-section="top" aria-current="true">Overview</a>
-                    <a href="#capabilities" data-section="capabilities">Capabilities</a>
-                    <a href="#experience" data-section="experience">Experience</a>
-                    <a href="#client-projects" data-section="client-projects">Client Projects</a>
-                    <a href="#projects" data-section="projects">Projects</a>
-                    <a href="#job-search-agent" data-section="job-search-agent">AI Job-Search Agent</a>
-                    <a href="#document-intelligence" data-section="document-intelligence">AI Document Intelligence</a>
-                    <a href="#customer-support-agent" data-section="customer-support-agent">AI Customer Support Agent</a>
-                    <a href="#smartdesk" data-section="smartdesk">SmartDesk Service Desk</a>
+                <button class="rail-menu-toggle" type="button" aria-expanded="false" aria-controls="rail-nav">
+                    <span class="rail-menu-label">Sections</span>
+                    <span class="rail-menu-current" data-nav-current>Overview</span>
+                    <svg class="rail-menu-chevron" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9" />
+                    </svg>
+                </button>
+
+                <nav id="rail-nav" class="rail-nav" aria-label="Portfolio sections">
+                    <div class="rail-nav-group" role="group" aria-labelledby="rail-group-portfolio">
+                        <p class="rail-nav-label" id="rail-group-portfolio">Portfolio</p>
+                        <a href="#top" data-section="top" aria-current="true">Overview</a>
+                        <a href="#capabilities" data-section="capabilities">Capabilities</a>
+                        <a href="#experience" data-section="experience">Experience</a>
+                        <a href="#client-projects" data-section="client-projects">Client Projects</a>
+                        <a href="#projects" data-section="projects">Projects</a>
+                    </div>
+                    <div class="rail-nav-group" role="group" aria-labelledby="rail-group-ai">
+                        <p class="rail-nav-label" id="rail-group-ai">AI projects</p>
+                        <a href="#job-search-agent" data-section="job-search-agent">AI Job-Search Agent</a>
+                        <a href="#document-intelligence" data-section="document-intelligence">AI Document Intelligence</a>
+                        <a href="#customer-support-agent" data-section="customer-support-agent">AI Customer Support Agent</a>
+                        <a href="#smartdesk" data-section="smartdesk">SmartDesk Service Desk</a>
+                    </div>
                 </nav>
             </div>
 
             <div class="rail-footer">
                 <p class="availability"><span class="status-dot" aria-hidden="true"></span>Available for new work</p>
                 <p class="rail-location">Rajshahi, Bangladesh</p>
-                <p class="rail-stack">PHP/ Laravel / JavaScript/ APIs / Web systems</p>
             </div>
         </aside>
 
